@@ -122,3 +122,57 @@
         margin: 0;
     }
 }
+
+// Modal de Demos WordPress
+.demo-modal {
+    width: min(94%, 1040px);
+
+    &__description {
+        font-size: 0.95rem;
+        color: $color-muted;
+        line-height: 1.6;
+        margin: 0 0 1.5rem;
+    }
+
+    &__subtitle {
+        font-size: 0.9rem;
+        font-weight: 600;
+        color: $color-accent;
+        margin: 0 0 0.75rem;
+        text-transform: uppercase;
+        letter-spacing: 0.5px;
+    }
+
+    &__media {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 1.5rem;
+        align-items: start;
+
+        @media (min-width: $bp-tablet) {
+            grid-template-columns: 1.45fr 0.85fr;
+        }
+    }
+
+    &__video {
+        width: 100%;
+        border-radius: 0.75rem;
+        border: 1px solid rgba($color-accent, 0.2);
+        background-color: $color-bg;
+        display: block;
+    }
+
+    &__mobile-frame {
+        max-height: 430px;
+        overflow-y: auto;
+        border-radius: 1rem;
+        border: 2px solid rgba($color-accent, 0.3);
+        background-color: $color-bg;
+    }
+
+    &__mobile-img {
+        width: 100%;
+        height: auto;
+        display: block;
+    }
+}

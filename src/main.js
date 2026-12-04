@@ -1,5 +1,6 @@
 import './sass/main.scss';
 import { initCertificatesModal } from './js/certificatesModal.js';
+import { initDemoModal } from './js/demoModal.js';
 
 // Mobile Menu Toggle
 const toggleBtn = document.querySelector('.navbar__toggle');
@@ -10,8 +11,9 @@ toggleBtn.addEventListener('click', () => {
   toggleBtn.classList.toggle('is-active');
 });
 
-// Initialize Certificates Modal
+// Initialize Modals
 initCertificatesModal();
+initDemoModal();
 
 const copyEmailBtn = document.getElementById('copy-email-btn');
 

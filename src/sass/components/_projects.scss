@@ -54,6 +54,33 @@
       box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
     }
 
+    &--featured {
+      @include breakpoint(desktop) {
+        grid-column: 1 / -1;
+        display: grid;
+        grid-template-columns: 1.1fr 1fr;
+        gap: 32px;
+        align-items: center;
+        padding: 32px;
+        padding-top: 54px;
+
+        .project-card__image {
+          margin-bottom: 0;
+          height: 100%;
+          object-fit: cover;
+        }
+      }
+    }
+
+    &__image-btn {
+      display: block;
+      width: 100%;
+      padding: 0;
+      border: none;
+      background: transparent;
+      cursor: pointer;
+    }
+
     &__badge {
       position: absolute;
       top: 16px;
