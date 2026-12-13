@@ -2,7 +2,7 @@
 
 My personal web development portfolio showcasing real-world e-commerce projects, interactive vanilla JavaScript applications, and modular frontend architectures.
 
-[![Portfolio Preview](./public/images/mi-portfolio.jpg)](https://mariafernandamamone.github.io/Fernanda-Mamone-Portfolio/)
+[![Portfolio Preview](./public/images/mi-portfolio.webp)](https://mariafernandamamone.github.io/Fernanda-Mamone-Portfolio/)
 
 👆 **Click the preview image above to visit the Live Portfolio!**
 
