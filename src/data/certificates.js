@@ -2,8 +2,8 @@ export const certificates = [
   {
     title: 'JavaScript',
     issuer: 'Conquer Blocks Academy',
-    image: '/images/certificates/javascript.jpg',
-    file: '/images/certificates/javascript.pdf',
+    image: '/images/certificates/javascript-avanzado.webp',
+    file: '/images/certificates/javascript-avanzado.pdf',
   },
   {
     title: 'Expert CSS',
