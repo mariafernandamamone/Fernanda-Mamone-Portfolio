@@ -1,40 +1,58 @@
 @use '../abstracts/abstracts' as *;
 
-.skills {  
+.skills {
   padding: 100px 0;
   background: $color-surface;
   text-align: center;
 
   &__list {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 16px;
     list-style: none;
     padding: 0;
-    margin-top: 40px;
+    margin: 40px auto 0;
+    max-width: 900px;
 
-    display: grid;
-    gap: 16px;
-
-    @include breakpoint(tablet) {
-      grid-template-columns: repeat(2, 1fr);
-    }
-
-    @include breakpoint(desktop) {
-      grid-template-columns: repeat(4, 1fr);
+    &--concepts {
+      margin-top: 20px;
     }
   }
 
   &__item {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
     background: $color-bg;
     color: $color-text;
-    padding: 14px 16px;
+    padding: 14px 20px;
     border-radius: 10px;
     font-size: 14px;
-    transition: all 0.2s ease;
     border: 1px solid transparent;
+    transition: all 0.2s ease;
 
     &:hover {
       transform: translateY(-4px);
-      border: 1px solid $color-primary;
+      border-color: $color-primary;
       color: $color-primary;
     }
+
+    &--concept {
+      color: $color-muted;
+      border-color: rgba($color-accent, 0.2);
+
+      &:hover {
+        color: $color-text;
+        border-color: $color-accent;
+      }
+    }
+  }
+
+  &__icon {
+    font-size: 22px;
+    line-height: 1;
+    flex-shrink: 0;
   }
 }
