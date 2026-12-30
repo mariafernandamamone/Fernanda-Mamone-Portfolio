@@ -1,5 +1,11 @@
 export const certificates = [
   {
+    title: 'TypeScript',
+    issuer: 'Conquer Blocks Academy',
+    image: '/images/certificates/typescript.webp',
+    file: '/images/certificates/typescript.pdf',
+  },
+  {
     title: 'JavaScript',
     issuer: 'Conquer Blocks Academy',
     image: '/images/certificates/javascript-avanzado.webp',
